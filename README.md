@@ -17,6 +17,41 @@
   把复杂的生产知识，做成可检查、可运行、可持续迭代的工具。
 </p>
 
+## What I am building
+
+I am an AI Tool Technical Artist focused on turning production rules into tools that artists can run, inspect, and trust. My current work connects DCC applications, game engines, web interfaces, and agent workflows.
+
+我目前专注于 AI 工具与美术生产管线：把资产规范、检查规则、交付决策和评审证据组织成真正进入 DCC 与引擎工作流的工具。
+
+### AI Tool TA DCC-first portfolio
+
+- **5 core workbenches:** Asset Protocol, Cross-DCC Rule Matrix, Visual Review, Texture Delivery, and Task Orchestrator.
+- **11 integrated capabilities:** asset handoff, engine preflight, platform preset comparison, transaction safety, Maya preset review, Blender/3ds Max/Unreal adapters, and animation handoff tools.
+- **Reviewable evidence:** the R24 presenter pack tracks 21 key evidence files across a 14-step demo route.
+- **Runtime:** Maya 2024 + AuroraView + React/TypeScript, with JSON evidence and public fixtures for repeatable review.
+
+<p>
+  <a href="https://ubik42.github.io/#tools"><strong>Explore the tool portfolio →</strong></a>
+</p>
+
+## Selected work
+
+| Project | Focus | Stack |
+| --- | --- | --- |
+| [AI Tool TA portfolio](https://ubik42.github.io/#tools) | DCC-first asset protocol, review, delivery, orchestration, and evidence | Maya 2024, AuroraView, React, TypeScript, Python |
+| [MayaCraft](https://github.com/Ubik42/MayaCraft) | Modular rig components and AI-readable execution contracts | Maya API, Python, rigging systems |
+| [Realtime & procedural art](https://lucasshen2002.artstation.com/) | Stylized worlds, VFX, SDF shaders, Houdini PCG, rigging, and DCC plugins | Unreal, Unity, Houdini, Maya |
+
+## How I work
+
+```text
+production problem
+  → explicit rule or contract
+  → DCC / engine integration
+  → preview and safe execution
+  → evidence, review, and handoff
+```
+
 <p align="center">
   <img src="./assets/readme/stack-atlas.svg" width="100%" alt="Technology atlas: Python, TypeScript, C++, GLSL, Maya, PySide6, Unreal, Houdini, Three.js, WebGL, React, Vue, FastAPI, MCP, Playwright, and agent workflows.">
 </p>
@@ -32,6 +67,15 @@
 <p align="center">
   <img src="./assets/readme/signal-strip.svg" width="100%" alt="Build signal: observe, structure, automate, inspect, and iterate.">
 </p>
+
+## Current direction
+
+- DCC and engine tools that expose intent, risk, and repair plans before changing a scene.
+- Cross-DCC validation contracts with host-specific adapters and consistent evidence output.
+- AI-assisted technical art workflows built around repeatable tools instead of one-off prompts.
+- Realtime graphics and procedural content across Unreal, Unity, Houdini, Maya, and WebGL.
+
+For the complete case studies and visual archive, visit [ubik42.github.io](https://ubik42.github.io/).
 
 <p align="center">
   <strong>Technical Artist × Toolmaker × System Builder</strong><br>
