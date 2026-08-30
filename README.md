@@ -34,6 +34,14 @@ I am an AI Tool Technical Artist focused on turning production rules into tools 
   <a href="https://ubik42.github.io/#tools"><strong>Explore the tool portfolio →</strong></a>
 </p>
 
+### Unreal client & engine systems
+
+| Project | Focus | Stack |
+| --- | --- | --- |
+| [Lyra Hero Arena](https://github.com/Ubik42/LyraHeroArena) | 五英雄多人射击、服务器权威选人、能力与比赛流程 | UE 5.7, Lyra, C++, GAS, Game Features |
+| [Crowd 200 Performance Lab](https://github.com/Ubik42/LyraHeroArena/tree/main/Plugins/PerformanceLab) | 200 NPC 的 AI、寻路、动画与渲染单变量 A/B | CSV Profiler, quality guards, reproducible benchmarks |
+| [UE Performance Workbench](https://github.com/Ubik42/LyraHeroArena/tree/main/Plugins/PerformanceWorkbench) | 在 Unreal Editor 内编排实验、校验合同并聚合 3+3 结果 | Slate, multi-process orchestration, JSON |
+
 ## Selected work
 
 | Project | Focus | Stack |
