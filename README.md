@@ -34,13 +34,15 @@ I am an AI Tool Technical Artist focused on turning production rules into tools 
   <a href="https://ubik42.github.io/#tools"><strong>Explore the tool portfolio →</strong></a>
 </p>
 
-### Unreal client & engine systems
+### Unreal 游戏与性能工程
+
+三项作品共享同一套 Lyra 工程与真实运行数据，但分别展示完整游戏开发、性能优化方法和 Editor 工具能力。
 
 | Project | Focus | Stack |
 | --- | --- | --- |
-| [Lyra Hero Arena](https://github.com/Ubik42/LyraHeroArena) | 五英雄多人射击、服务器权威选人、能力与比赛流程 | UE 5.7, Lyra, C++, GAS, Game Features |
-| [Crowd 200 Performance Lab](https://github.com/Ubik42/LyraHeroArena/tree/main/Plugins/PerformanceLab) | 200 NPC 的 AI、寻路、动画与渲染单变量 A/B | CSV Profiler, quality guards, reproducible benchmarks |
-| [UE Performance Workbench](https://github.com/Ubik42/LyraHeroArena/tree/main/Plugins/PerformanceWorkbench) | 在 Unreal Editor 内编排实验、校验合同并聚合 3+3 结果 | Slate, multi-process orchestration, JSON |
+| [Lyra Hero Arena｜五英雄多人对战游戏](https://github.com/Ubik42/LyraHeroArena) | 五名英雄、服务器权威能力装配、轮换占点与团队死斗完整比赛流程 | UE 5.7, Lyra, C++, GAS, Game Features |
+| [多角色高负载场景性能优化](https://github.com/Ubik42/LyraHeroArena/tree/main/Plugins/PerformanceLab) | AI、寻路、Animation / IK LOD、渲染、网络等独立单变量 A/B | CSV Profiler, Unreal Insights, quality guards |
+| [UE Performance Workbench｜性能实验工作台](https://github.com/Ubik42/LyraHeroArena/tree/main/Plugins/PerformanceWorkbench) | 在 Unreal Editor 内启动实验、校验负载与质量并聚合正式 3+3 结果 | Slate, multi-process orchestration, JSON |
 
 ## Selected work
 
