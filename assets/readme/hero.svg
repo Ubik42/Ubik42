@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
-  <title id="title">沈裕焱 — AI 工具管线 TA 与引擎工具开发</title>
+  <title id="title">沈裕焱 — 技术美术、工具管线与引擎开发</title>
   <desc id="desc">连接美术生产、DCC 工具、实时引擎、客户端与 AI 自动化的个人技术主页封面。</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -24,18 +24,16 @@
 
   <g id="identity" transform="translate(58 46)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif">
     <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" letter-spacing="2.4">
-      <rect width="12" height="12" fill="#b7f34a"/><text x="25" y="12" fill="#b7f34a">UBIK42 // TECHNICAL ART &amp; ENGINEERING</text>
-      <text x="503" y="12" fill="#74809c">BUILD / TEST / DELIVER</text>
+      <rect width="12" height="12" fill="#b7f34a"/><text x="25" y="12" fill="#b7f34a">技术美术 / 工具管线 / 引擎工程</text>
+      <text x="610" y="12" text-anchor="end" fill="#74809c">构建 · 验证 · 交付</text>
     </g>
-    <text y="106" fill="#f7f5ef" font-size="78" font-weight="850" letter-spacing="-4">LUCAS SHEN</text>
-    <text y="153" fill="#9aa7c5" font-size="29" font-weight="680">沈裕焱</text>
-    <text x="118" y="153" fill="#7c5cff" font-size="29" font-weight="850">×</text>
-    <text x="151" y="153" fill="#28d7ff" font-size="27" font-weight="760">AI 工具管线 TA / 引擎工具开发</text>
+    <text y="106" fill="#f7f5ef" font-size="82" font-weight="850" letter-spacing="-3">沈裕焱</text>
+    <text y="153" fill="#28d7ff" font-size="26" font-weight="760">AI 工具管线技术美术 / 引擎与客户端开发</text>
 
     <path d="M0 188H530" stroke="#91a0c5" stroke-opacity="0.3"/>
     <path d="M0 188H142" stroke="#b7f34a" stroke-width="4"/>
-    <text y="233" fill="#f7f5ef" font-size="27" font-weight="760">DCC × ENGINE × CLIENT</text>
-    <text y="269" fill="#f7f5ef" font-size="27" font-weight="760">× AI / AIGC</text>
+    <text y="233" fill="#f7f5ef" font-size="27" font-weight="760">连接美术生产、实时引擎与软件工程</text>
+    <text y="269" fill="#f7f5ef" font-size="27" font-weight="760">让复杂流程成为真正可用的工具</text>
     <text y="315" fill="#9aa7c5" font-size="20" font-weight="540">把生产规范、引擎能力与工程方法</text>
     <text y="345" fill="#9aa7c5" font-size="20" font-weight="540">做成可运行、可验证、可交付的工具。</text>
 
@@ -48,8 +46,8 @@
   </g>
 
   <g id="layer-core" transform="translate(718 30)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif">
-    <text x="0" y="16" fill="#7e8aa8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" letter-spacing="1.8">CROSS-DOMAIN BUILD CORE</text>
-    <text x="394" y="16" text-anchor="end" fill="#b7f34a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">04 LAYERS</text>
+    <text x="0" y="16" fill="#7e8aa8" font-size="17" font-weight="700" letter-spacing="1.2">跨领域开发能力</text>
+    <text x="394" y="16" text-anchor="end" fill="#b7f34a" font-size="15" font-weight="700">四层协作</text>
     <path d="M196 49V405" stroke="#7080a8" stroke-opacity="0.4" stroke-dasharray="4 8"/>
     <circle cx="196" cy="210" r="157" fill="none" stroke="#7c5cff" stroke-opacity="0.25"/>
     <circle cx="196" cy="210" r="112" fill="none" stroke="#28d7ff" stroke-opacity="0.18"/>
@@ -61,29 +59,29 @@
       <path d="M141 0L282 50L141 100L0 50Z" fill="#7c5cff" opacity="0.26" stroke="#a994ff" stroke-width="2"/>
       <path d="M0 50V75L141 125V100Z" fill="#4935a9" opacity="0.9"/>
       <path d="M282 50V75L141 125V100Z" fill="#34267f" opacity="0.9"/>
-      <text x="141" y="57" text-anchor="middle" fill="#f7f5ef" font-size="23" font-weight="830">AI / AIGC</text>
+      <text x="141" y="57" text-anchor="middle" fill="#f7f5ef" font-size="23" font-weight="830">AI 与 AIGC</text>
     </g>
     <g transform="translate(55 155)">
       <path d="M141 0L282 50L141 100L0 50Z" fill="url(#cyan)" opacity="0.78" stroke="#67eaff" stroke-width="2"/>
       <path d="M0 50V75L141 125V100Z" fill="#126f91"/>
       <path d="M282 50V75L141 125V100Z" fill="#0c506c"/>
-      <text x="141" y="57" text-anchor="middle" fill="#071019" font-size="23" font-weight="850">TOOLS / SERVICES</text>
+      <text x="141" y="57" text-anchor="middle" fill="#071019" font-size="23" font-weight="850">工具与服务</text>
     </g>
     <g transform="translate(55 228)">
       <path d="M141 0L282 50L141 100L0 50Z" fill="url(#violet)" opacity="0.9" stroke="#b19cff" stroke-width="2"/>
       <path d="M0 50V75L141 125V100Z" fill="#5238bc"/>
       <path d="M282 50V75L141 125V100Z" fill="#37258a"/>
-      <text x="141" y="57" text-anchor="middle" fill="#fff" font-size="23" font-weight="850">ENGINE / CLIENT</text>
+      <text x="141" y="57" text-anchor="middle" fill="#fff" font-size="23" font-weight="850">引擎与客户端</text>
     </g>
     <g transform="translate(55 301)">
       <path d="M141 0L282 50L141 100L0 50Z" fill="#b7f34a" opacity="0.94" stroke="#d6ff8b" stroke-width="2"/>
       <path d="M0 50V75L141 125V100Z" fill="#719c22"/>
       <path d="M282 50V75L141 125V100Z" fill="#4e7214"/>
-      <text x="141" y="57" text-anchor="middle" fill="#10150a" font-size="23" font-weight="880">DCC / ART</text>
+      <text x="141" y="57" text-anchor="middle" fill="#10150a" font-size="23" font-weight="880">DCC 与美术</text>
     </g>
 
     <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#8390ae">
-      <text x="0" y="425">INPUT  / COMPLEX WORK</text><text x="394" y="425" text-anchor="end">OUTPUT / USABLE TOOL</text>
+      <text x="0" y="425">输入 / 真实生产问题</text><text x="394" y="425" text-anchor="end">输出 / 可用工具</text>
       <path d="M0 440H394" stroke="#7d89a7" stroke-opacity="0.35"/>
       <rect x="0" y="452" width="394" height="7" rx="3" fill="#1e2942"/>
       <rect x="0" y="452" width="318" height="7" rx="3" fill="#7c5cff"/>
