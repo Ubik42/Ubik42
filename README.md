@@ -1,5 +1,7 @@
 # 沈裕焱 / Lucas Shen
 
+**中文** | [English](README.en.md)
+
 [个人主页与作品集](https://ubik42.github.io/) · [ArtStation](https://lucasshen2002.artstation.com/) · [邮箱](mailto:lucasshen2002@gmail.com)
 
 ## 技术栈
