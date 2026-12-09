@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="52" viewBox="0 0 880 52">
+<style>
+.r{opacity:0;animation:in .6s cubic-bezier(.2,.7,.2,1) 1540ms forwards}
+@keyframes in{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+.g{stroke:#30363d;stroke-width:1.5;fill:none;stroke-linecap:round}
+.p{animation:pulse 2.4s ease-in-out 2140ms infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.7)}}
+text{font-family:'Segoe UI Variable Text','Segoe UI',-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+</style>
+<defs><linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#f59e0b" stop-opacity=".55"/></linearGradient></defs>
+<g class="r"><rect x="4" y="10" rx="16" width="94.08000000000001" height="32" fill="url(#d)"/>
+<circle class="p" cx="24" cy="26" r="4.5" fill="#fff"/>
+<text x="38" y="32" font-size="17" font-weight="700" fill="#fff">Text</text>
+<text x="110.08000000000001" y="31" font-size="13" fill="#8b949e">2 个仓库</text>
+<line x1="184.08" y1="26" x2="872" y2="26" stroke="#30363d" stroke-dasharray="2 6" stroke-linecap="round"/></g>
+<line class="g" x1="18" y1="42" x2="18" y2="52"/>
+</svg>

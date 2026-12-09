@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="46" viewBox="0 0 880 46">
+<style>
+.r{opacity:0;animation:in .6s cubic-bezier(.2,.7,.2,1) 1330ms forwards}
+@keyframes in{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+.g{stroke:#30363d;stroke-width:1.5;fill:none;stroke-linecap:round}
+.p{animation:pulse 2.4s ease-in-out 1930ms infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.7)}}
+text{font-family:'Segoe UI Variable Text','Segoe UI',-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+</style>
+<line class="g" x1="18" y1="0" x2="18" y2="46"/><g class="r"><path class="g" d="M44 0V23M44 23h14"/>
+<rect x="60" y="6" rx="10" width="808" height="34" fill="#0d1117" stroke="#30363d"/>
+<rect x="60" y="6" rx="2" width="3" height="34" fill="#0ea5e9"/>
+<text x="76" y="28" font-size="15" font-weight="650" fill="#e6edf3" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace">knowledge_graph_demo</text>
+<text x="266.4000000000001" y="27.5" font-size="13" fill="#8b949e">本科在校项目: 全民导师制项目代码</text>
+<text x="793.68" y="27.5" font-size="12" fill="#8b949e" text-anchor="end">★ 1</text>
+<circle class="p" cx="811.68" cy="23" r="4.5" fill="#3572A5"/><text x="820.68" y="27.5" font-size="12" fill="#8b949e">Python</text></g>
+</svg>

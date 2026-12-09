@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="46" viewBox="0 0 880 46">
+<style>
+.r{opacity:0;animation:in .6s cubic-bezier(.2,.7,.2,1) 1050ms forwards}
+@keyframes in{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+.g{stroke:#cbd5e1;stroke-width:1.5;fill:none;stroke-linecap:round}
+.p{animation:pulse 2.4s ease-in-out 1650ms infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.7)}}
+text{font-family:'Segoe UI Variable Text','Segoe UI',-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+</style>
+<line class="g" x1="18" y1="0" x2="18" y2="46"/><g class="r"><path class="g" d="M44 0V23M44 23h14"/>
+<rect x="60" y="6" rx="10" width="808" height="34" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="60" y="6" rx="2" width="3" height="34" fill="#0ea5e9"/>
+<text x="76" y="28" font-size="15" font-weight="650" fill="#0f172a" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace">Vue3_Digital_Twin</text>
+<text x="239.94000000000005" y="27.5" font-size="13" fill="#64748b">本科在校项目: 实习期间开发的数字孪生项目部分代码</text>
+<text x="813.84" y="27.5" font-size="12" fill="#64748b" text-anchor="end">★ 7</text>
+<circle class="p" cx="831.84" cy="23" r="4.5" fill="#41b883"/><text x="840.84" y="27.5" font-size="12" fill="#64748b">Vue</text></g>
+</svg>

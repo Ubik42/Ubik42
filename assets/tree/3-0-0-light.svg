@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="46" viewBox="0 0 880 46">
+<style>
+.r{opacity:0;animation:in .6s cubic-bezier(.2,.7,.2,1) 1960ms forwards}
+@keyframes in{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+.g{stroke:#cbd5e1;stroke-width:1.5;fill:none;stroke-linecap:round}
+.p{animation:pulse 2.4s ease-in-out 2560ms infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.7)}}
+text{font-family:'Segoe UI Variable Text','Segoe UI',-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+</style>
+<g class="r"><path class="g" d="M44 0V23M44 23h14"/>
+<rect x="60" y="6" rx="10" width="808" height="34" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="60" y="6" rx="2" width="3" height="34" fill="#ec4899"/>
+<text x="76" y="28" font-size="15" font-weight="650" fill="#0f172a" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace">Panthesia</text>
+<text x="169.38" y="27.5" font-size="13" fill="#64748b">Panthesia — local piano practice, notation, performance feedback, and music works…</text>
+<text x="807.12" y="27.5" font-size="12" fill="#64748b" text-anchor="end">★ 1</text>
+<circle class="p" cx="825.12" cy="23" r="4.5" fill="#dea584"/><text x="834.12" y="27.5" font-size="12" fill="#64748b">Rust</text></g>
+</svg>
