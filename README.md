@@ -1,21 +1,3 @@
-# 沈裕焱 / Lucas Shen
-
-**中文** | [English](README.en.md)
-
-[个人主页与作品集](https://ubik42.github.io/) · [ArtStation](https://lucasshen2002.artstation.com/) · [邮箱](mailto:lucasshen2002@gmail.com)
-
-## 技术栈
-
-| 方向 | 技术与工具 |
-| --- | --- |
-| 编程语言 | C++、C#、Python、TypeScript、JavaScript、SQL |
-| 游戏引擎与客户端 | Unreal Engine、Unity、Gameplay、UMG、Slate、Blueprint、编辑器插件 |
-| 图形与动画 | Direct3D 12、Vulkan、OpenGL、HLSL、PBR、Jolt Physics、ozz-animation |
-| DCC 与技术美术 | Maya、Blender、PySide / Qt、Houdini、Rez、资产管线 |
-| AI 与 AIGC | LLM 工具调用、Agent、ComfyUI、工作流编排 |
-| 应用与服务 | React、Tauri、FastAPI、SQLite、Docker、Kubernetes |
-| 分析与协作 | Unreal Insights、RenderDoc、Git、CI、TAPD |
-
 ## 公开仓库
 
 - **3D 与技术美术**
@@ -32,8 +14,6 @@
   - [pdf-to-epub-pipeline](https://github.com/Ubik42/pdf-to-epub-pipeline) — PDF 转 EPUB 3 管线
 - **音乐**
   - [Panthesia](https://github.com/Ubik42/Panthesia) — 本地钢琴练习、记谱、演奏反馈与音乐工作站
-  - [Neothesia](https://github.com/Ubik42/Neothesia) — Neothesia 钢琴练习分支（Fork）
-  - [GiantMIDI-Piano](https://github.com/Ubik42/GiantMIDI-Piano) — GiantMIDI 钢琴数据集（Fork）
 - **效率工具**
   - [Keel](https://github.com/Ubik42/Keel) — 跨平台数字资产与媒体管理，AI 检索
   - [PyArsenal](https://github.com/Ubik42/PyArsenal) — Python 脚本图形化管理
