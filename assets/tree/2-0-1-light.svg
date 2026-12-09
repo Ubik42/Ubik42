@@ -11,7 +11,7 @@ text{font-family:'Segoe UI Variable Text','Segoe UI',-apple-system,BlinkMacSyste
 <rect x="60" y="6" rx="10" width="808" height="34" fill="#ffffff" stroke="#e2e8f0"/>
 <rect x="60" y="6" rx="2" width="3" height="34" fill="#f59e0b"/>
 <text x="76" y="28" font-size="15" font-weight="650" fill="#0f172a" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace">pdf-to-epub-pipeline</text>
-<text x="266.4000000000001" y="27.5" font-size="13" fill="#64748b">PDF-to-EPUB 3 conversion pipeline with visual document parsing and tex…</text>
+<text x="266.4000000000001" y="27.5" font-size="13" fill="#64748b">Turn text or scanned PDFs and EPUBs into an HTML reading edition and c…</text>
 
 <circle class="p" cx="811.68" cy="23" r="4.5" fill="#3572A5"/><text x="820.68" y="27.5" font-size="12" fill="#64748b">Python</text></g>
 </svg>

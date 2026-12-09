@@ -11,7 +11,7 @@ text{font-family:'Segoe UI Variable Text','Segoe UI',-apple-system,BlinkMacSyste
 <rect x="60" y="6" rx="10" width="808" height="34" fill="#0d1117" stroke="#30363d"/>
 <rect x="60" y="6" rx="2" width="3" height="34" fill="#7c5cff"/>
 <text x="76" y="28" font-size="15" font-weight="650" fill="#e6edf3" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace">MayaCraft</text>
-<text x="169.38" y="27.5" font-size="13" fill="#8b949e">综合maya插件工具，绑定/动画/蒙皮/技术调试</text>
+<text x="169.38" y="27.5" font-size="13" fill="#8b949e">Maya 2025 中文角色绑定与动画工具：Rig Graph、FK/IK 匹配、蒙皮权重诊断、动画重定向与接…</text>
 <text x="793.68" y="27.5" font-size="12" fill="#8b949e" text-anchor="end">★ 4</text>
 <circle class="p" cx="811.68" cy="23" r="4.5" fill="#3572A5"/><text x="820.68" y="27.5" font-size="12" fill="#8b949e">Python</text></g>
 </svg>

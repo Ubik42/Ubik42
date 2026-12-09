@@ -11,7 +11,7 @@ text{font-family:'Segoe UI Variable Text','Segoe UI',-apple-system,BlinkMacSyste
 <rect x="60" y="6" rx="10" width="808" height="34" fill="#ffffff" stroke="#e2e8f0"/>
 <rect x="60" y="6" rx="2" width="3" height="34" fill="#0ea5e9"/>
 <text x="76" y="28" font-size="15" font-weight="650" fill="#0f172a" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace">OpencodeSrcChineseDoc</text>
-<text x="275.2200000000001" y="27.5" font-size="13" fill="#64748b">opencode源码中文文档详解，子文件夹里也都有README.md，PromptCont…</text>
+<text x="275.2200000000001" y="27.5" font-size="13" fill="#64748b">OpenCode 源码中文详解：逐模块讲解会话、工具、Provider、Agent 与…</text>
 <text x="766.8" y="27.5" font-size="12" fill="#64748b" text-anchor="end">★ 26</text>
 <circle class="p" cx="784.8" cy="23" r="4.5" fill="#3178c6"/><text x="793.8" y="27.5" font-size="12" fill="#64748b">TypeScript</text></g>
 </svg>

@@ -11,7 +11,7 @@ text{font-family:'Segoe UI Variable Text','Segoe UI',-apple-system,BlinkMacSyste
 <rect x="60" y="6" rx="10" width="808" height="34" fill="#0d1117" stroke="#30363d"/>
 <rect x="60" y="6" rx="2" width="3" height="34" fill="#7c5cff"/>
 <text x="76" y="28" font-size="15" font-weight="650" fill="#e6edf3" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace">shadertoy-lib</text>
-<text x="204.66000000000003" y="27.5" font-size="13" fill="#8b949e"></text>
+<text x="204.66000000000003" y="27.5" font-size="13" fill="#8b949e">Top 1000 Shadertoy shaders with Chinese deep-dive analyses, local WebG…</text>
 <text x="766.8" y="27.5" font-size="12" fill="#8b949e" text-anchor="end">★ 1</text>
 <circle class="p" cx="784.8" cy="23" r="4.5" fill="#3178c6"/><text x="793.8" y="27.5" font-size="12" fill="#8b949e">TypeScript</text></g>
 </svg>

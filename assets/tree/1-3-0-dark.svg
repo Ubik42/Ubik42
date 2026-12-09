@@ -11,7 +11,7 @@ text{font-family:'Segoe UI Variable Text','Segoe UI',-apple-system,BlinkMacSyste
 <rect x="60" y="6" rx="10" width="808" height="34" fill="#0d1117" stroke="#30363d"/>
 <rect x="60" y="6" rx="2" width="3" height="34" fill="#0ea5e9"/>
 <text x="76" y="28" font-size="15" font-weight="650" fill="#e6edf3" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace">PLFB</text>
-<text x="125.28" y="27.5" font-size="13" fill="#8b949e">本科在校项目: &lt;生物信息编程&gt; 课程代码</text>
+<text x="125.28" y="27.5" font-size="13" fill="#8b949e">本科《生物信息编程》课程 C 语言代码：GenBank 转 FASTA、KMP 序列匹配、FASTQ 中 DNA 序列压缩与解压</text>
 <text x="827.28" y="27.5" font-size="12" fill="#8b949e" text-anchor="end">★ 1</text>
 <circle class="p" cx="845.28" cy="23" r="4.5" fill="#555555"/><text x="854.28" y="27.5" font-size="12" fill="#8b949e">C</text></g>
 </svg>
