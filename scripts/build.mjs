@@ -2,7 +2,7 @@
 // 用法：node scripts/build.mjs [--note <Obsidian 笔记路径>]
 // 依赖本机 gh 登录。列表名「领域·主题」拆成两级；「我的仓库」「作品集特供」不参与分组。
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -202,7 +202,11 @@ function buildNote(lists, path) {
     for (const r of l.items) lines.push(`  - [${r.nameWithOwner}](${r.url})${r.isPrivate ? ' 〔私有〕' : ''}`);
   }
   lines.push('');
-  writeFileSync(path, lines.join('\n'));
+  // 只替换笔记中「# 收藏列表」（旧名「# 仓库列表」）及其后的内容，保留前面的属性与其他记录
+  const old = existsSync(path) ? readFileSync(path, 'utf8') : '';
+  const m = /^# (收藏列表|仓库列表)[ \t]*\r?$/m.exec(old);
+  const head = m ? old.slice(0, m.index) : old ? old.replace(/\s*$/, '\n\n') : '';
+  writeFileSync(path, head + lines.join('\n'));
   return mine?.items.length ?? 0;
 }
 
