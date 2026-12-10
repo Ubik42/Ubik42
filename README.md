@@ -1,38 +1,103 @@
 <!-- 由 scripts/build.mjs 按星标列表生成，不要手改 -->
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-light.svg" alt="3D" align="top" width="880"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-0-light.svg" alt="引擎与游戏" align="top" width="880"></picture>
-<a href="https://github.com/Ubik42/Noemancer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-0-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-0-0-light.svg" alt="Noemancer — AI-agent-native C++20 game engine and editor: shared Editor/CLI/MCP commands, C# scripting, Jolt physics, D3D12/Vulkan." align="top" width="880"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-1-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-1-light.svg" alt="绑定动画" align="top" width="880"></picture>
-<a href="https://github.com/Ubik42/advanced-skeleton-python-refactor"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-1-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-1-0-light.svg" alt="advanced-skeleton-python-refactor — AdvancedSkeleton 6.925 Maya 自动绑定的 Python 重写，按原版 MEL 行为逐项对照（进行中）" align="top" width="880"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-2-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-2-light.svg" alt="Maya" align="top" width="880"></picture>
-<a href="https://github.com/Ubik42/MayaCraft"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-2-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-2-0-light.svg" alt="MayaCraft — Maya 2025 中文角色绑定与动画工具：Rig Graph、FK/IK 匹配、蒙皮权重诊断、动画重定向与接触 IK" align="top" width="880"></picture></a>
-<a href="https://github.com/Ubik42/MayaIndieTool"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-2-1-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-2-1-light.svg" alt="MayaIndieTool — Maya 技术美术小工具：场景层级与节点连接导出、Set 管理、MEL 分析与 VS Code MEL 导航" align="top" width="880"></picture></a>
-<a href="https://github.com/Ubik42/jby-toolbox-next"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-2-2-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-2-2-light.svg" alt="jby-toolbox-next — 劲爆羊工具盒 4.3.18 的 Maya 2025 统一重写：456 个绑定、动画、蒙皮、建模工具，中文 PySide6 工作台" align="top" width="880"></picture></a>
-<a href="https://github.com/Ubik42/advanced-skeleton-python-refactor"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-2-3-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-2-3-light.svg" alt="advanced-skeleton-python-refactor — AdvancedSkeleton 6.925 Maya 自动绑定的 Python 重写，按原版 MEL 行为逐项对照（进行中）" align="top" width="880"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-3-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-3-light.svg" alt="渲染" align="top" width="880"></picture>
-<a href="https://github.com/Ubik42/shadertoy-lib"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-3-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/0-3-0-light.svg" alt="shadertoy-lib — Top 1000 Shadertoy shaders with Chinese deep-dive analyses, local WebGL viewer, learning path and AI search index." align="top" width="880"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-light.svg" alt="CS" align="top" width="880"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-0-light.svg" alt="前端" align="top" width="880"></picture>
-<a href="https://github.com/Ubik42/vue_shop"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-0-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-0-0-light.svg" alt="vue_shop — 本科《信息管理系统》课程作业：Vue2 + Element UI 电商后台前端，含登录与 Token 路由守卫（后端未公开）" align="top" width="880"></picture></a>
-<a href="https://github.com/Ubik42/Vue3_Digital_Twin"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-0-1-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-0-1-light.svg" alt="Vue3_Digital_Twin — 本科实习项目：基于 Vue3 + TypeScript + Three.js（TresJS）的 WebGL 数字孪生前端，含 FBX 模型加载与关节动画" align="top" width="880"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-1-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-1-light.svg" alt="Agent" align="top" width="880"></picture>
-<a href="https://github.com/Ubik42/OpencodeSrcChineseDoc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-1-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-1-0-light.svg" alt="OpencodeSrcChineseDoc — OpenCode 源码中文详解：逐模块讲解会话、工具、Provider、Agent 与提示词组装 | Chinese guide to the OpenCode source" align="top" width="880"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-2-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-2-light.svg" alt="AI应用" align="top" width="880"></picture>
-<a href="https://github.com/Ubik42/knowledge_graph_demo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-2-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-2-0-light.svg" alt="knowledge_graph_demo — 本科项目：中文电影知识图谱构建练习，Scrapy 爬取百科 → D2RQ 转 RDF → Jena Fuseki SPARQL 问答（KBQA）与 ES 语义搜索" align="top" width="880"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-3-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-3-light.svg" alt="编程基础" align="top" width="880"></picture>
-<a href="https://github.com/Ubik42/PLFB"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-3-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/1-3-0-light.svg" alt="PLFB — 本科《生物信息编程》课程 C 语言代码：GenBank 转 FASTA、KMP 序列匹配、FASTQ 中 DNA 序列压缩与解压" align="top" width="880"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/2-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/2-light.svg" alt="Text" align="top" width="880"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/2-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/2-0-light.svg" alt="写作与阅读" align="top" width="880"></picture>
-<a href="https://github.com/Ubik42/semantic-book-profile"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/2-0-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/2-0-0-light.svg" alt="semantic-book-profile — Strict EPUB 3 profile with a 60-rule linter, CJK typography checks, and AI-assisted conversion to HTML + EPUB." align="top" width="880"></picture></a>
-<a href="https://github.com/Ubik42/pdf-to-epub-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/2-0-1-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/2-0-1-light.svg" alt="pdf-to-epub-pipeline — Turn text or scanned PDFs and EPUBs into an HTML reading edition and clean EPUB 3, with MinerU OCR and AI translation." align="top" width="880"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/3-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/3-light.svg" alt="Music" align="top" width="880"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/3-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/3-0-light.svg" alt="钢琴" align="top" width="880"></picture>
-<a href="https://github.com/Ubik42/Panthesia"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/3-0-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/3-0-0-light.svg" alt="Panthesia — 开源 Windows 钢琴练习软件 | Open-source piano practice app: MIDI/MusicXML, falling notes, following score, wait mode" align="top" width="880"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/4-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/4-light.svg" alt="PC" align="top" width="880"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/4-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/4-0-light.svg" alt="文件与搜索" align="top" width="880"></picture>
-<a href="https://github.com/Ubik42/Keel"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/4-0-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/4-0-0-light.svg" alt="Keel — Local-first digital asset manager for Windows: tag, filter and preview images, video, audio and 3D in your own folders." align="top" width="880"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/5-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/5-light.svg" alt="生活与娱乐" align="top" width="880"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/5-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/5-0-light.svg" alt="生活与娱乐" align="top" width="880"></picture>
-<a href="https://github.com/Ubik42/utah-campus-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/5-0-0-dark.svg"><img src="https://raw.githubusercontent.com/Ubik42/Ubik42/main/assets/tree/5-0-0-light.svg" alt="utah-campus-jobs — 犹他大学校内兼职岗位中文整理与可筛选 Excel | University of Utah part-time on-campus jobs, translated and filterable" align="top" width="880"></picture></a>
-</p>
+
+## 3D
+
+### 引擎与游戏
+
+#### [Noemancer](https://github.com/Ubik42/Noemancer)
+
+面向 AI Agent 的 C++20 游戏引擎与编辑器：编辑器、CLI、MCP 共用命令，C# 脚本，Jolt 物理，D3D12 / Vulkan
+
+### 绑定动画
+
+#### [advanced-skeleton-python-refactor](https://github.com/Ubik42/advanced-skeleton-python-refactor)
+
+AdvancedSkeleton 6.925 Maya 自动绑定的 Python 重写，按原版 MEL 行为逐项对照（进行中）
+
+### Maya
+
+#### [MayaCraft](https://github.com/Ubik42/MayaCraft)
+
+Maya 2025 中文角色绑定与动画工具：Rig Graph、FK/IK 匹配、蒙皮权重诊断、动画重定向与接触 IK
+
+#### [MayaIndieTool](https://github.com/Ubik42/MayaIndieTool)
+
+Maya 技术美术小工具：场景层级与节点连接导出、Set 管理、MEL 分析与 VS Code MEL 导航
+
+#### [jby-toolbox-next](https://github.com/Ubik42/jby-toolbox-next)
+
+劲爆羊工具盒 4.3.18 的 Maya 2025 统一重写：456 个绑定、动画、蒙皮、建模工具，中文 PySide6 工作台
+
+#### [advanced-skeleton-python-refactor](https://github.com/Ubik42/advanced-skeleton-python-refactor)
+
+AdvancedSkeleton 6.925 Maya 自动绑定的 Python 重写，按原版 MEL 行为逐项对照（进行中）
+
+### 渲染
+
+#### [shadertoy-lib](https://github.com/Ubik42/shadertoy-lib)
+
+Shadertoy 前 1000 名着色器的中文深度解析，含本地 WebGL 查看器、学习路线与 AI 检索索引
+
+## CS
+
+### 前端
+
+#### [vue_shop](https://github.com/Ubik42/vue_shop)
+
+本科《信息管理系统》课程作业：Vue2 + Element UI 电商后台前端，含登录与 Token 路由守卫（后端未公开）
+
+#### [Vue3_Digital_Twin](https://github.com/Ubik42/Vue3_Digital_Twin)
+
+本科实习项目：基于 Vue3 + TypeScript + Three.js（TresJS）的 WebGL 数字孪生前端，含 FBX 模型加载与关节动画
+
+### Agent
+
+#### [OpencodeSrcChineseDoc](https://github.com/Ubik42/OpencodeSrcChineseDoc)
+
+OpenCode 源码中文详解：逐模块讲解会话、工具、Provider、Agent 与提示词组装
+
+### AI应用
+
+#### [knowledge_graph_demo](https://github.com/Ubik42/knowledge_graph_demo)
+
+本科项目：中文电影知识图谱构建练习，Scrapy 爬取百科 → D2RQ 转 RDF → Jena Fuseki SPARQL 问答（KBQA）与 ES 语义搜索
+
+### 编程基础
+
+#### [PLFB](https://github.com/Ubik42/PLFB)
+
+本科《生物信息编程》课程 C 语言代码：GenBank 转 FASTA、KMP 序列匹配、FASTQ 中 DNA 序列压缩与解压
+
+## Text
+
+### 写作与阅读
+
+#### [semantic-book-profile](https://github.com/Ubik42/semantic-book-profile)
+
+严格语义书籍规范（SBP）：EPUB 3 严格子集，60 条规则的 lint、中文排版检查，AI 辅助转换为 HTML 与 EPUB
+
+#### [pdf-to-epub-pipeline](https://github.com/Ubik42/pdf-to-epub-pipeline)
+
+把文字版或扫描版 PDF、EPUB 制成 HTML 阅读版和干净的 EPUB 3，支持 MinerU OCR 与 AI 翻译
+
+## Music
+
+### 钢琴
+
+#### [Panthesia](https://github.com/Ubik42/Panthesia)
+
+开源 Windows 钢琴练习软件
+
+## PC
+
+### 文件与搜索
+
+#### [Keel](https://github.com/Ubik42/Keel)
+
+Windows 本地优先的数字资产管理器：在你自己的文件夹里给图片、视频、音频和 3D 打标签、筛选与预览
+
+## 生活与娱乐
+
+### [utah-campus-jobs](https://github.com/Ubik42/utah-campus-jobs)
+
+犹他大学校内兼职岗位中文整理与可筛选 Excel
