@@ -195,5 +195,6 @@
   "xiaoyifang/goldendict-ng": "新一代 GoldenDict 词典软件",
   "shazhongcheng/Unity-Shader-Study": "Unity 着色器学习记录",
   "MiniMax-AI/MiniMax-M4": "MiniMax M4 大模型",
-  "OppositeNor/render-lab": "由 AI Agent 演示渲染算法的实验室，使用 Rust 与 WebGPU"
+  "OppositeNor/render-lab": "由 AI Agent 演示渲染算法的实验室，使用 Rust 与 WebGPU",
+  "Ubik42/driftport": "浮港议会：原创暗选角色与城市建造网页桌游，8 位性格各异的 AI NPC 对手，可在线试玩"
 }

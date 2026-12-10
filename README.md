@@ -67,3 +67,7 @@
 ## 生活与娱乐
 
 [utah-campus-jobs](https://github.com/Ubik42/utah-campus-jobs)：犹他大学校内兼职岗位中文整理与可筛选 Excel
+
+## 小游戏
+
+[driftport](https://github.com/Ubik42/driftport)：浮港议会：原创暗选角色与城市建造网页桌游，8 位性格各异的 AI NPC 对手，可在线试玩
