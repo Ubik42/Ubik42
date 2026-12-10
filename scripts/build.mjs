@@ -48,6 +48,7 @@ function group(lists, pick) {
     if (!domains.has(d)) domains.set(d, []);
     domains.get(d).push({ topic: t, list: l, items });
   }
+  for (const topics of domains.values()) topics.sort((x, y) => x.topic.localeCompare(y.topic, 'zh'));
   return [...domains.entries()].sort((a, b) => domainRank(a[0]) - domainRank(b[0]) || a[0].localeCompare(b[0], 'zh'));
 }
 
@@ -58,7 +59,7 @@ const hasZh = (s) => (s.match(/[\u4e00-\u9fff]/g) ?? []).length >= 4;
 /** 中文简介：优先取 data/desc-zh.json；原简介是「中文 | English」时取中文半句。 */
 function zhDesc(r) {
   if (ZH[r.nameWithOwner]) return ZH[r.nameWithOwner];
-  const d = (r.description ?? '').replace(/\s+/g, ' ').trim();
+  const d = (r.description ?? '').replace(/:[a-z0-9_+-]+:\s*/g, '').replace(/\s+/g, ' ').trim();
   const zh = d.split(/\s*[|｜]\s*/).find(hasZh);
   if (zh) return zh;
   if (d || r.owner.login === OWNER) missing.add(r.nameWithOwner);
@@ -66,7 +67,19 @@ function zhDesc(r) {
 }
 const mark = (r) => (r.owner.login === OWNER ? (r.isPrivate ? '🔒 ' : '🌐 ') : '');
 
-/** 领域 ##、主题 ###、仓库 ####，简介写在仓库标题下一行。 */
+const ownRank = (r) => (r.owner.login !== OWNER ? 2 : r.isPrivate ? 1 : 0);
+/** 一个仓库一行：标记、链接、中文简介。列表内按自己公开、自己私有、其他排序（原顺序为次序）。 */
+function repoLines(items, emoji) {
+  return items
+    .map((r, i) => [r, i])
+    .sort((a, b) => ownRank(a[0]) - ownRank(b[0]) || a[1] - b[1])
+    .flatMap(([r]) => {
+      const d = zhDesc(r);
+      return [`${emoji ? mark(r) : ''}[${r.name}](${r.url})${d ? '：' + d : ''}`, ''];
+    });
+}
+
+/** 领域 ##、主题 ### 用标题，仓库为普通文本行。 */
 function section(domains, { emoji, level = 2 }) {
   const h = (n) => '#'.repeat(level + n);
   const out = [];
@@ -74,12 +87,7 @@ function section(domains, { emoji, level = 2 }) {
     out.push(`${h(0)} ${domain}`, '');
     for (const t of topics) {
       if (t.topic) out.push(`${h(1)} ${t.topic}`, '');
-      const sub = t.topic ? 2 : 1;
-      for (const r of t.items) {
-        out.push(`${h(sub)} ${emoji ? mark(r) : ''}[${r.name}](${r.url})`, '');
-        const d = zhDesc(r);
-        if (d) out.push(d, '');
-      }
+      out.push(...repoLines(t.items, emoji));
     }
   }
   return out;
@@ -110,11 +118,7 @@ function buildNote(lists, path) {
   for (const l of special) {
     lines.push(`### ${l.name}`, '');
     if (l.description) lines.push(l.description, '');
-    for (const r of l.items) {
-      lines.push(`#### ${mark(r)}[${r.name}](${r.url})`, '');
-      const d = zhDesc(r);
-      if (d) lines.push(d, '');
-    }
+    lines.push(...repoLines(l.items, true));
   }
   // 只替换笔记中「# 收藏列表」（旧名「# 仓库列表」）及其后的内容，保留前面的属性与其他记录
   const old = existsSync(path) ? readFileSync(path, 'utf8') : '';

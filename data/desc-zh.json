@@ -190,5 +190,10 @@
   "datawhalechina/agentic-rl-lab": "复现与研究 LLM Agent 的强化学习算法：GRPO、GSPO、DAPO、Search-R1、ReTool 等",
   "microsoft/ai-agents-for-beginners": "18 节课入门构建 AI Agent",
   "punkpeye/awesome-mcp-servers": "MCP 服务合集",
-  "czlonkowski/n8n-mcp": "让 Claude、ChatGPT、Cursor 等 AI 助手操作 n8n 的 MCP 服务：调试、编辑、校验、测试与构建工作流"
+  "czlonkowski/n8n-mcp": "让 Claude、ChatGPT、Cursor 等 AI 助手操作 n8n 的 MCP 服务：调试、编辑、校验、测试与构建工作流",
+  "FooSoft/anki-connect": "Anki 插件，提供远程 API 来创建记忆卡片",
+  "xiaoyifang/goldendict-ng": "新一代 GoldenDict 词典软件",
+  "shazhongcheng/Unity-Shader-Study": "Unity 着色器学习记录",
+  "MiniMax-AI/MiniMax-M4": "MiniMax M4 大模型",
+  "OppositeNor/render-lab": "由 AI Agent 演示渲染算法的实验室，使用 Rust 与 WebGPU"
 }
